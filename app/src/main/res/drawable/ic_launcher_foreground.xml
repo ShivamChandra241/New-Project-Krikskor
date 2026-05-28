@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 1. Stylized Shadow of the Cricket Bat for extra 3D pop and visual weight -->
+    <path
+        android:fillColor="#30000000"
+        android:pathData="M35,71 L41,77 L66,52 L60,46 Z" />
+    <path
+        android:fillColor="#30000000"
+        android:pathData="M61,47 L79,29 L82,32 L64,50 Z" />
+
+    <!-- 2. Cricket Bat Blade (Crisp Pure White for supreme contrast) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M32,68 C33.5,71.5 36.5,74.5 38,74 L63,49 L57,43 Z" />
+
+    <!-- 3. Cricket Bat Handle Grip (High-contrast cyan grip matching TeamACyan) -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M58,44 L76,26 C77.5,24.5 80.5,27.5 79,29 L61,47 Z" />
+    
+    <!-- Fine grip rib lines for spectacular modern material detail -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="0.8"
+        android:pathData="M63,39 L66,42 M67,35 L70,38 M71,31 L74,34" />
+
+    <!-- 4. Cricket Ball (Neon Orange matching TeamBOrange) -->
+    <path
+        android:fillColor="#FF3D00"
+        android:pathData="M72,57 A9,9 0 1,1 71.9,57 Z" />
+
+    <!-- Dynamic Curved Ball Seam Seam (stitching) in White -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:pathData="M65,61 C68,66 73,71 79,69" />
+
+    <!-- Pure-sporty aesthetic highlight dot on the cricket ball -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M70,61 A1.5,1.5 0 1,1 69.9,61 Z" />
+</vector>
